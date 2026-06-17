@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Реквизиты — ООО «Горизонт»</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Times New Roman', serif;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #000;
+      background: #fff;
+      padding: 60px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 20px;
+      text-align: center;
+      margin-bottom: 40px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .logo-print {
+      text-align: center;
+      margin-bottom: 40px;
+      font-family: Arial, sans-serif;
+    }
+    .logo-print .name {
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 4px;
+    }
+    .logo-print .tagline {
+      font-size: 11px;
+      color: #666;
+      letter-spacing: 3px;
+      margin-top: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+    td {
+      padding: 10px 0;
+      vertical-align: top;
+    }
+    td:first-child {
+      width: 35%;
+      color: #555;
+      font-weight: bold;
+    }
+    .divider {
+      border-top: 2px solid #000;
+      margin: 30px 0;
+    }
+    .section-title {
+      font-size: 16px;
+      font-weight: bold;
+      margin: 30px 0 15px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .stamp-area {
+      margin-top: 60px;
+      text-align: right;
+      color: #666;
+      font-size: 12px;
+    }
+    @media print {
+      body { padding: 0; }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="logo-print">
+    <div class="name">ГОРИЗОНТ</div>
+    <div class="tagline">ГОРИЗОНТАЛЬНО-НАПРАВЛЕННОЕ БУРЕНИЕ</div>
+  </div>
+
+  <h1>Реквизиты предприятия</h1>
+
+  <div class="section-title">Основные сведения</div>
+  <table>
+    <tr><td>Полное наименование</td><td>Общество с ограниченной ответственностью «Горизонт»</td></tr>
+    <tr><td>Сокращённое наименование</td><td>ООО «Горизонт»</td></tr>
+    <tr><td>ИНН</td><td>7701234567</td></tr>
+    <tr><td>КПП</td><td>770101001</td></tr>
+    <tr><td>ОГРН</td><td>1157746123456</td></tr>
+    <tr><td>ОКПО</td><td>12345678</td></tr>
+    <tr><td>ОКВЭД</td><td>43.21, 42.21.1, 71.12.2</td></tr>
+    <tr><td>Дата регистрации</td><td>15 марта 2007 года</td></tr>
+  </table>
+
+  <div class="divider"></div>
+
+  <div class="section-title">Юридический адрес</div>
+  <table>
+    <tr><td>Адрес</td><td>125438, г. Альметьевск ул.Производственная д10 каб 7</td></tr>
+  </table>
+
+  <div class="section-title">Почтовый адрес</div>
+  <table>
+    <tr><td>Адрес</td><td>125438, г. Альметьевск ул.Производственная д10 каб 7</td></tr>
+  </table>
+
+  <div class="divider"></div>
+
+  <div class="section-title">Банковские реквизиты</div>
+  <table>
+    <tr><td>Банк</td><td>ПАО СБЕРБАНК РОССИИ, г. Москва</td></tr>
+    <tr><td>Расчётный счёт</td><td>40702810100000001234</td></tr>
+    <tr><td>Корреспондентский счёт</td><td>30101810400000000225</td></tr>
+    <tr><td>БИК</td><td>044525225</td></tr>
+  </table>
+
+  <div class="divider"></div>
+
+  <div class="section-title">Контактная информация</div>
+  <table>
+    <tr><td>Телефон</td><td>+7 (495) 123-45-67</td></tr>
+    <tr><td>Телефон (диспетчер)</td><td>+7 (916) 123-45-67</td></tr>
+    <tr><td>Email</td><td>info@horizon-gnb.ru</td></tr>
+    <tr><td>Сайт</td><td>www.horizon-gnb.ru</td></tr>
+  </table>
+
+  <div class="divider"></div>
+
+  <div class="section-title">Руководство</div>
+  <table>
+    <tr><td>Генеральный директор</td><td>Иванов Иван Иванович (действует на основании Устава)</td></tr>
+  </table>
+
+  <div class="stamp-area">
+    <p>Документ сформирован: <span id="date"></span></p>
+    <p style="margin-top: 40px;">М.П.</p>
+  </div>
+
+  <div class="no-print" style="margin-top: 40px; text-align: center;">
+    <button onclick="window.print()" style="padding: 12px 32px; font-size: 14px; cursor: pointer;">Печать / Сохранить как PDF</button>
+  </div>
+
+  <script>
+    document.getElementById('date').textContent = new Date().toLocaleDateString('ru-RU');
+  </script>
+
+
+  <!-- ==================== PRIVACY MODAL ==================== -->
+  <div class="modal-overlay" id="privacyModal">
+    <div class="modal-content" style="max-width: 720px;">
+      <button class="modal-close" aria-label="Закрыть" onclick="closePrivacyModal()">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <h3 style="margin-bottom: 24px;">Политика конфиденциальности</h3>
+      <div style="max-height: 60vh; overflow-y: auto; padding-right: 16px;">
+        <p style="color: var(--silver); margin-bottom: 16px; line-height: 1.7;">Настоящая Политика конфиденциальности персональных данных действует в отношении всей информации, которую Общество с ограниченной ответственностью «Горизонт» может получить о Пользователе во время использования сайта.</p>
+
+        <h4 style="color: var(--white); margin: 20px 0 12px; font-size: 16px;">1. Общие положения</h4>
+        <p style="color: var(--silver); margin-bottom: 12px; line-height: 1.7;">1.1. Использование Пользователем сайта означает согласие с настоящей Политикой конфиденциальности и условиями обработки персональных данных Пользователя.</p>
+        <p style="color: var(--silver); margin-bottom: 12px; line-height: 1.7;">1.2. В случае несогласия с условиями Политики конфиденциальности Пользователь должен прекратить использование сайта.</p>
+
+        <h4 style="color: var(--white); margin: 20px 0 12px; font-size: 16px;">2. Предмет политики</h4>
+        <p style="color: var(--silver); margin-bottom: 12px; line-height: 1.7;">2.1. Настоящая Политика конфиденциальности устанавливает обязательства Администрации сайта по неразглашению и обеспечению режима защиты конфиденциальности персональных данных, которые Пользователь предоставляет по запросу Администрации сайта при регистрации на сайте или при оформлении заявки.</p>
+        <p style="color: var(--silver); margin-bottom: 12px; line-height: 1.7;">2.2. Персональные данные, разрешённые к обработке в рамках настоящей Политики конфиденциальности, предоставляются Пользователем путём заполнения форм на сайте и включают в себя следующую информацию: фамилию, имя, отчество Пользователя; контактный телефон; адрес электронной почты (e-mail).</p>
+
+        <h4 style="color: var(--white); margin: 20px 0 12px; font-size: 16px;">3. Цели сбора персональной информации пользователя</h4>
+        <p style="color: var(--silver); margin-bottom: 12px; line-height: 1.7;">3.1. Персональные данные Пользователя Администрация сайта может использовать в целях: идентификации Пользователя, оформившего заявку на сайте; установления с Пользователем обратной связи, включая направление уведомлений, запросов; определения местонахождения Пользователя для обеспечения безопасности и предотвращения мошенничества.</p>
+
+        <h4 style="color: var(--white); margin: 20px 0 12px; font-size: 16px;">4. Обязательства сторон</h4>
+        <p style="color: var(--silver); margin-bottom: 12px; line-height: 1.7;">4.1. Пользователь обязан: предоставить информацию о персональных данных, необходимую для пользования сайтом; обновить, дополнить предоставленную информацию о персональных данных в случае изменения данной информации.</p>
+        <p style="color: var(--silver); margin-bottom: 12px; line-height: 1.7;">4.2. Администрация сайта обязана: использовать полученную информацию исключительно для целей, указанных в п. 3 настоящей Политики конфиденциальности; обеспечить хранение конфиденциальной информации в тайне, не разглашать без предварительного письменного разрешения Пользователя.</p>
+
+        <h4 style="color: var(--white); margin: 20px 0 12px; font-size: 16px;">5. Ответственность сторон</h4>
+        <p style="color: var(--silver); margin-bottom: 12px; line-height: 1.7;">5.1. Администрация сайта, не исполнившая свои обязательства, несёт ответственность за убытки, понесённые Пользователем в связи с неправомерным использованием персональных данных.</p>
+
+        <h4 style="color: var(--white); margin: 20px 0 12px; font-size: 16px;">6. Дополнительные условия</h4>
+        <p style="color: var(--silver); margin-bottom: 12px; line-height: 1.7;">6.1. Администрация сайта вправе вносить изменения в настоящую Политику конфиденциальности без согласия Пользователя.</p>
+        <p style="color: var(--silver); margin-bottom: 12px; line-height: 1.7;">6.2. Новая Политика конфиденциальности вступает в силу с момента её размещения на сайте, если иное не предусмотрено новой редакцией Политики конфиденциальности.</p>
+      </div>
+      <button class="btn btn-secondary" style="margin-top: 24px;" onclick="closePrivacyModal()">Закрыть</button>
+    </div>
+  </div>
+
+</body>
+</html>
